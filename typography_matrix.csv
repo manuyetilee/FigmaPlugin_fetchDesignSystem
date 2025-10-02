@@ -1,0 +1,15 @@
+Element,Default Class / Style,Modifier Classes,Notes
+h1,h1,text-h1-alt,Main page heading
+h1,text-size-display,,Hero/Display style
+h2,h2,,Section heading
+h3,h3,,Subsection heading
+h4,h4,,Small heading
+p,p (body-md),"text-body-md-medium, text-body-md-bold",Default body copy
+p,text-body-lg,,Larger lead paragraph
+p,text-body-sm,,Smaller paragraph
+p,text-body-xs,text-body-xs-medium,Extra small paragraph
+p,text-body-2xs,,Very small paragraph
+small,text-caption-lg,"text-caption-lg-medium, text-caption-lg-tall, text-caption-lg-tight",Large supporting text
+small,text-caption-md,text-caption-md-medium,Medium supporting text
+small/span,text-caption-sm,"text-caption-sm-medium, text-caption-sm-bold, text-caption-sm-tall, text-caption-sm-tight","Small captions, labels"
+small/span,text-caption-xs,"text-caption-xs-light, text-caption-xs-medium","Tiny captions, metadata"

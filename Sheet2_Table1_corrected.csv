@@ -1,0 +1,119 @@
+Size rem,Weight,Align,Hierarchy,Element,Default Class / Style,Modifier Class,Font Weight,Line Height,Original SF Weight,Font Weight (Inter)
+6rem / AUTO,weight 700,align LEFT,Display & Headings,h1,text-size-display,–,700,normal,700,700
+5rem / AUTO,weight 700,align LEFT,Display & Headings,h1,,–,700,normal,700,700
+5rem / 3.375rem,weight 590,align LEFT,Display & Headings,h1,text-h1-alt,–,590,3.375rem,590,600
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align CENTER,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+4rem / AUTO,weight 700,align LEFT,Display & Headings,h2,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+3rem / AUTO,weight 700,align LEFT,Display & Headings,h3,,–,700,normal,700,700
+2.5rem / AUTO,weight 590,align LEFT,Display & Headings,h4,,–,590,normal,590,600
+2.5rem / AUTO,weight 590,align LEFT,Display & Headings,h4,,–,590,normal,590,600
+2.25rem / AUTO,weight 400,align CENTER,Body text,p,text-body-lg,–,400,normal,400,400
+2rem / AUTO,weight 400,align LEFT,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 590,align LEFT,Body text,p,text-body-md,text-body-md-medium,590,normal,590,600
+2rem / AUTO,weight 590,align LEFT,Body text,p,text-body-md,text-body-md-medium,590,normal,590,600
+2rem / AUTO,weight 590,align LEFT,Body text,p,text-body-md,text-body-md-medium,590,normal,590,600
+2rem / AUTO,weight 590,align LEFT,Body text,p,text-body-md,text-body-md-medium,590,normal,590,600
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 590,align CENTER,Body text,p,text-body-md,text-body-md-medium,590,normal,590,600
+2rem / AUTO,weight 400,align CENTER,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 400,align LEFT,Body text,p,text-body-md,–,400,normal,400,400
+2rem / AUTO,weight 700,align LEFT,Body text,p,text-body-md,text-body-md-bold,700,normal,700,700
+2rem / AUTO,weight 700,align LEFT,Body text,p,text-body-md,text-body-md-bold,700,normal,700,700
+2rem / AUTO,weight 700,align LEFT,Body text,p,text-body-md,text-body-md-bold,700,normal,700,700
+1.75rem / AUTO,weight 400,align LEFT,Body text,p,text-body-sm,–,400,normal,400,400
+1.5rem / AUTO,weight 400,align CENTER,Body text,p,text-body-xs,–,400,normal,400,400
+1.5rem / AUTO,weight 400,align LEFT,Body text,p,text-body-xs,–,400,normal,400,400
+1.5rem / AUTO,weight 400,align LEFT,Body text,p,text-body-xs,–,400,normal,400,400
+1.5rem / AUTO,weight 400,align LEFT,Body text,p,text-body-xs,–,400,normal,400,400
+1.5rem / AUTO,weight 400,align LEFT,Body text,p,text-body-xs,–,400,normal,400,400
+1.5rem / AUTO,weight 400,align CENTER,Body text,p,text-body-xs,–,400,normal,400,400
+1.5rem / AUTO,weight 510,align LEFT,Body text,p,text-body-xs,text-body-xs-medium,510,normal,510,500
+1.5rem / AUTO,weight 510,align LEFT,Body text,p,text-body-xs,text-body-xs-medium,510,normal,510,500
+1.5rem / AUTO,weight 510,align LEFT,Body text,p,text-body-xs,text-body-xs-medium,510,normal,510,500
+1.5rem / AUTO,weight 510,align LEFT,Body text,p,text-body-xs,text-body-xs-medium,510,normal,510,500
+1.5rem / AUTO,weight 510,align LEFT,Body text,p,text-body-xs,text-body-xs-medium,510,normal,510,500
+1.5rem / AUTO,weight 510,align LEFT,Body text,p,text-body-xs,text-body-xs-medium,510,normal,510,500
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.4375rem / AUTO,weight 400,align CENTER,Body text,p,text-body-2xs,–,400,normal,400,400
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-medium,590,normal,590,600
+1.25rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-medium,590,normal,590,600
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 400,align CENTER,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / AUTO,weight 590,align CENTER,Supporting text,small,text-caption-lg,text-caption-lg-medium,590,normal,590,600
+1.25rem / 1.5rem,weight 400,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-tall,400,1.5rem,400,400
+1.25rem / AUTO,weight 400,align LEFT,Supporting text,small,text-caption-lg,–,400,normal,400,400
+1.25rem / 1rem,weight 590,align CENTER,Supporting text,small,text-caption-lg,text-caption-lg-tight,590,1rem,590,600
+1.25rem / 1rem,weight 400,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-tight,400,1rem,400,400
+1.25rem / 1rem,weight 400,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-tight,400,1rem,400,400
+1.25rem / 1rem,weight 400,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-tight,400,1rem,400,400
+1.25rem / 1rem,weight 400,align LEFT,Supporting text,small,text-caption-lg,text-caption-lg-tight,400,1rem,400,400
+1.0625rem / AUTO,weight 510,align LEFT,Supporting text,small,text-caption-md,–,510,normal,510,500
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 510,align LEFT,Supporting text,small,text-caption-md,–,510,normal,510,500
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1.0625rem / AUTO,weight 590,align LEFT,Supporting text,small,text-caption-md,text-caption-md-medium,590,normal,590,600
+1rem / 1.25rem,weight 700,align LEFT,Supporting text,small,text-caption-sm,text-caption-sm-bold,700,1.25rem,700,700
+1rem / 1.125rem,weight 510,align LEFT,Supporting text,small,text-caption-sm,text-caption-sm-medium,510,1.125rem,510,500
+1rem / AUTO,weight 400,align LEFT,Supporting text,small,text-caption-sm,–,400,normal,400,400
+1rem / AUTO,weight 400,align LEFT,Supporting text,small,text-caption-sm,–,400,normal,400,400
+0.8125rem / AUTO,weight 400,align LEFT,Supporting text,small,text-caption-xs,–,400,normal,400,400
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 510,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-medium,510,normal,510,500
+0.8125rem / AUTO,weight 400,align LEFT,Supporting text,small,text-caption-xs,–,400,normal,400,400
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 274,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-light,274,normal,274,300
+0.8125rem / AUTO,weight 510,align LEFT,Supporting text,small,text-caption-xs,text-caption-xs-medium,510,normal,510,500

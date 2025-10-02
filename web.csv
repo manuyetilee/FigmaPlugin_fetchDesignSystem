@@ -1,0 +1,120 @@
+Content idx,Size idx,Device,Section,Content,Size,Size rem,Weight,Align
+2,2.0,Web,Section 1,Let's learn together!,80px / AUTO,5rem / AUTO,weight 700,align LEFT
+2,9.0,Web,Section 1,The #1 Interactive and Fun Alphabet App for Little Learners.,24px / AUTO,1.5rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,Methodology,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,Benefits,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,App Features,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,Pricing,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,Testimonials,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,FAQ,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,11.0,Web,Nav Bar,Subscribe,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,English,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,Español,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,Français,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+1,10.0,Web,Nav Bar,عربي,23px / AUTO,1.4375rem / AUTO,weight 400,align CENTER
+3,4.0,Web,Section 2,Listening,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+3,7.0,Web,Section 2,Our first step is to teach our kids how to write each letter and learn  its sound. This allows for laying the foundations of oral comprehension  and expression.,32px / AUTO,2rem / AUTO,weight 400,align LEFT
+3,11.0,Web,Section 2,Methodology,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+3,3.0,Web,Section 2,Learning process,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+4,11.0,Web,Section 3,Benefits,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+4,3.0,Web,Section 3,Interactive Game Play,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+4,7.0,Web,Section 3,Interactive Gameplay,32px / AUTO,2rem / AUTO,weight 590,align LEFT
+4,9.0,Web,Section 3,No two kids learn the same way· that’s  why we designed multiple fun and interactive paths! Whether tracing  letters· playing games· or solving puzzles· kids can master the alphabet at their own pace.,24px / AUTO,1.5rem / AUTO,weight 400,align LEFT
+4,7.0,Web,Section 3,Age-Appropiate,32px / AUTO,2rem / AUTO,weight 590,align LEFT
+4,9.0,Web,Section 3,Designed specifically for young learners with a gradual progression.,24px / AUTO,1.5rem / AUTO,weight 400,align LEFT
+4,7.0,Web,Section 3,Cognitive development,32px / AUTO,2rem / AUTO,weight 590,align LEFT
+4,9.0,Web,Section 3,Learning a new language enhances cognitive development and mental flexibility through the mastery of a new linguistic structures.,24px / AUTO,1.5rem / AUTO,weight 400,align LEFT
+4,7.0,Web,Section 3,Ad free,32px / AUTO,2rem / AUTO,weight 590,align LEFT
+4,9.0,Web,Section 3,An ad-free experience ensures a safe and uninterrupted learning environment· allowing kids to focus without distractions.,24px / AUTO,1.5rem / AUTO,weight 400,align LEFT
+5,11.0,Web,Section 4,Features,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+5,3.0,Web,Section 4,More Features More Fun,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+6,4.0,Web,Section 5,Parents Report,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+6,7.0,Web,Section 5,Dive deeper into your child’s learning journey with detailed reports  that highlight their strengths· challenges· and achievements. Get tips  on how to support their learning at home.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+7,4.0,Web,Section 6,Multiple Profiles,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+7,7.0,Web,Section 6,Perfect for families! Create separate profiles for each child for a personalized learning experience.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+8,4.0,Web,Section 7,Trophy System,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+8,7.0,Web,Section 7,Every achievement deserves recognition! Whether it’s mastering tricky letters or completing a level· kids collect trophies that show just how far they’ve come.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+9,4.0,Web,Section 8,Unique Skins,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+9,7.0,Web,Section 8,Bring some extra fun to the learning experience with colorful·  creative skins! Kids can customize their journey and express their  personality as they progress.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+10,4.0,Web,Section 9,Multilingual Learning Experience,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+10,7.0,Web,Section 9,Our app supports Arabic· English· Spanish· French· Japanese· and Chinese· allowing kids worldwide to navigate and learn in their preferred language.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+11,4.0,Web,Section 10,Multi Platform,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+11,7.0,Web,Section 10,Perfect for families! Create separate profiles for each child for a personalized learning experience.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+12,4.0,Web,Section 11,Multi Platform,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+12,7.0,Web,Section 11,Perfect for families! Create separate profiles for each child for a personalized learning experience.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+13,4.0,Web,Section 12,Animojis,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+13,7.0,Web,Section 12,Take the fun beyond the app with playful iOS stickers! Use them in your messages to reinforce learning and add a touch of creativity to everyday conversations.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+14,4.0,Web,Section 13,Exciting Journeys for Every Letter,48px / AUTO,3rem / AUTO,weight 700,align LEFT
+14,7.0,Web,Section 13,Explore over 20 unique paths· backgrounds· and adventures· specially designed for each letter-animal of the alphabet. Keep your child engaged with interactive and educational experiences that make learning fun and dynamic!,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+15,12.0,Web,Section 14,Get Started,17px / AUTO,1.0625rem / AUTO,weight 510,align LEFT
+15,2.0,Web,Section 14,Free,80px / 54px,5rem / 3.375rem,weight 590,align LEFT
+15,14.0,Web,Section 14,One Time Life Purchase,13px / AUTO,0.8125rem / AUTO,weight 400,align LEFT
+15,11.0,Web,Section 14,Features:,20px / AUTO,1.25rem / AUTO,weight 590,align LEFT
+15,12.0,Web,Section 14,Access to 3 Letters,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Start learning with the first three letters of alphabet.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,39 Skins,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Customize the learning experience with 39 free skins.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,In-Game Currency & Skins,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Earn coins while playing and use them to unlock new skins and customize your experience!,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Purchase Coins,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Need more coins? You can purchase additional coins in-game to enhance your adventure!,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Multilingual Learning,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Change it to Arabic· English· Spanish· French· Japanese or Chinese.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,14.0,Web,Section 14,In-App Purchase,13px / AUTO,0.8125rem / AUTO,weight 510,align LEFT
+15,12.0,Web,Section 14,Full Arabic Alphabet,17px / AUTO,1.0625rem / AUTO,weight 510,align LEFT
+15,,Web,Section 14,$14.99,MIXED / 54px,MIXED / 3.375rem,weight 590,align LEFT
+15,14.0,Web,Section 14,One Time Life Purchase,13px / AUTO,0.8125rem / AUTO,weight 400,align LEFT
+15,11.0,Web,Section 14,Features:,20px / AUTO,1.25rem / AUTO,weight 590,align LEFT
+15,12.0,Web,Section 14,Full Arabic alphabet,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Gain access to all 28 letters· giving your child a complete learning experience.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Exclusive Skin Designs,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Enjoy all free skins plus unique· exclusive designs for Pro users.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Multiple Profiles,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Set up as many profiles as you need· with individualized tracking for each child.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Parent Progress Reports,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Reports that show your child’s progress· strengths· and learning milestones.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,In-Game Currency & Skins,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Earn coins while playing and use them to unlock new skins and customize your experience!,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Purchase Coins,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Need more coins? You can purchase additional coins in-game to enhance your adventure!,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,12.0,Web,Section 14,Multilingual Learning,17px / AUTO,1.0625rem / AUTO,weight 590,align LEFT
+15,14.0,Web,Section 14,Change it to Arabic· English· Spanish· French· Japanese or Chinese.,13px / AUTO,0.8125rem / AUTO,weight 274,align LEFT
+15,14.0,Web,Section 14,In-App Purchase,13px / AUTO,0.8125rem / AUTO,weight 510,align LEFT
+15,11.0,Web,Section 14,Prices,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+15,3.0,Web,Section 14,Plan & Prices,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+16,6.0,Web,Section 15,“My kids love this app! The interactive lessons and fun games keep them engaged for hours. It’s amazing to see them excited to learn the Arabic alphabet while having so much fun. Highly recommend for any parent looking for an educational and entertaining app!”,36px / AUTO,2.25rem / AUTO,weight 400,align CENTER
+16,7.0,Web,Section 15,Aisha,32px / AUTO,2rem / AUTO,weight 590,align CENTER
+16,9.0,Web,Section 15,Parent of Two,24px / AUTO,1.5rem / AUTO,weight 400,align CENTER
+16,11.0,Web,Section 15,Testimonials,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+16,3.0,Web,Section 15,Parent Testimonials,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+17,3.0,Web,Section 16,Every day· more parents choose us to make Alphabet learning fun and easy for their kids.,64px / AUTO,4rem / AUTO,weight 700,align CENTER
+18,11.0,Web,Section 17,FAQ,20px / AUTO,1.25rem / AUTO,weight 400,align CENTER
+18,3.0,Web,Section 17,Frequently Asked Questions,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+18,7.0,Web,Section 17,We’ve got the answers to help  guide you through the process.,32px / AUTO,2rem / AUTO,weight 400,align CENTER
+18,9.0,Web,Section 17,General Questions,24px / AUTO,1.5rem / AUTO,weight 510,align LEFT
+18,9.0,Web,Section 17,Features and Content,24px / AUTO,1.5rem / AUTO,weight 510,align LEFT
+18,9.0,Web,Section 17,Pricing and Payments,24px / AUTO,1.5rem / AUTO,weight 510,align LEFT
+18,9.0,Web,Section 17,Ads and Privacy,24px / AUTO,1.5rem / AUTO,weight 510,align LEFT
+18,9.0,Web,Section 17,Learning and Progress,24px / AUTO,1.5rem / AUTO,weight 510,align LEFT
+18,9.0,Web,Section 17,Feedback and Suggestions,24px / AUTO,1.5rem / AUTO,weight 510,align LEFT
+18,5.0,Web,Section 17,What is Arabic 4 Kids?,40px / AUTO,2.5rem / AUTO,weight 590,align LEFT
+18,8.0,Web,Section 17,Arabic 4 Kids is an educational app designed to teach children the Arabic alphabet in an engaging· interactive· and fun way. It combines learning with games and activities to help kids master the basics of the Arabic language.,28px / AUTO,1.75rem / AUTO,weight 400,align LEFT
+18,5.0,Web,Section 17,Who is the app suitable for?,40px / AUTO,2.5rem / AUTO,weight 590,align LEFT
+19,1.0,Web,Section 18,Learning Arabic Has Never Been This Fun!,96px / AUTO,6rem / AUTO,weight 700,align LEFT
+19,7.0,Web,Section 18,An interactive app designed to help your kids learn a new language through play and exploration,32px / AUTO,2rem / AUTO,weight 400,align LEFT
+20,3.0,Web,Section 19,Discover our multiverse of learning!,64px / AUTO,4rem / AUTO,weight 700,align LEFT
+20,7.0,Web,Section 19,French for kids,32px / AUTO,2rem / AUTO,weight 700,align LEFT
+20,7.0,Web,Section 19,Spanish for kids,32px / AUTO,2rem / AUTO,weight 700,align LEFT
+20,7.0,Web,Section 19,English for kids,32px / AUTO,2rem / AUTO,weight 700,align LEFT
+21,11.0,Web,Footer,Subscribe to our newsletter,20px / AUTO,1.25rem / AUTO,weight 590,align CENTER
+21,11.0,Web,Footer,Email address,20px / 24px,1.25rem / 1.5rem,weight 400,align LEFT
+21,13.0,Web,Footer,Subscribe,16px / 20px,1rem / 1.25rem,weight 700,align LEFT
+21,13.0,Web,Footer,Copyright © 2025 Studio4kids. All rights reserved.,16px / 18px,1rem / 1.125rem,weight 510,align LEFT
+21,11.0,Web,Footer,Made with love from Bolivia,20px / AUTO,1.25rem / AUTO,weight 400,align LEFT
+21,13.0,Web,Footer,Terms of Service,16px / AUTO,1rem / AUTO,weight 400,align LEFT
+21,13.0,Web,Footer,Privacy Policy,16px / AUTO,1rem / AUTO,weight 400,align LEFT
+21,11.0,Web,Footer,Site Map,20px / 16px,1.25rem / 1rem,weight 590,align CENTER
+21,11.0,Web,Footer,Our Apps,20px / 16px,1.25rem / 1rem,weight 400,align LEFT
+21,11.0,Web,Footer,About Us,20px / 16px,1.25rem / 1rem,weight 400,align LEFT
+21,11.0,Web,Footer,Our Team,20px / 16px,1.25rem / 1rem,weight 400,align LEFT
+21,11.0,Web,Footer,Blog,20px / 16px,1.25rem / 1rem,weight 400,align LEFT
